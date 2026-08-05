@@ -1,0 +1,1 @@
+![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](file:///C:/Users/Rohit/Downloads/akashimage/WhatsApp%20Image%202026-07-30%20at%208.21.05%20PM.jpeg)
